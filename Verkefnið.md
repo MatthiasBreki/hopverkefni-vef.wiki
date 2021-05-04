@@ -1,1 +1,1 @@
-Við byrjuðum á því að teikna upp hvernig við vildum hafa vefsíðuna. <a href="">Sjá eftirfarandi teikningu hér.</a> Við skiptum síðan hlutverkum jafnt á milli okkarí samsetningu vefsíðar. síðan kláruðum við verkefnið og vorum báðir mjög sáttir með það.
+Við byrjuðum á því að teikna upp hvernig við vildum hafa vefsíðuna. <a href="https://github.com/MatthiasBreki/hopverkefni-vef/blob/main/wireframe.jpg">Sjá eftirfarandi teikningu hér.</a> Við skiptum síðan hlutverkum jafnt á milli okkarí samsetningu vefsíðar. síðan kláruðum við verkefnið og vorum báðir mjög sáttir með það.
